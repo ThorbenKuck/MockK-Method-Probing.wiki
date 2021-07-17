@@ -1,0 +1,1 @@
+The term "MethodProbe" referrers to a MethoBarrier, that retains information about the method as it was called.
