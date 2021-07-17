@@ -1,0 +1,1 @@
+The term "MethodBarrier" referrers to a barrier that blocks until the specified method has been called.
